@@ -9,6 +9,10 @@ Reference implementation for a **FULL FLEDGED** ONLINE application featuring:
 - Observability (OpenTelemtry, fault-injection, tracebility)
 - CICD/DevOps
 - Agentic SRE
+- RSI Recursive Self-Improvement
+
+<img width="586" height="711" alt="image" src="https://github.com/user-attachments/assets/21264264-47a3-4c08-9784-7976da62e240" />
+
 
 The first goal for this project is to have a *silly* small app like the "tic-tac-toe" as a **canonical** implementation to provide
 baseline for more advanced reusable chain of tools like observability and AI engineering stack. The second goal is to use
